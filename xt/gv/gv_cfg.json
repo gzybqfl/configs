@@ -1,0 +1,10 @@
+{
+  "Prod": {
+    "r6": "server.gathrivi.xyz",
+    "d1": "home.gathrivi.com"
+  },
+  "Test": {
+    "r6": "testgp-server.xiatiaotechnology.xyz",
+    "d1": "xt-gathrivi.testapp.xiatiaotechnology.xyz"
+  }
+}
