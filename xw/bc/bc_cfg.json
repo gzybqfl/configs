@@ -1,0 +1,10 @@
+{
+  "Prod": {
+    "q2": "fllx6p.baksacred.xyz",
+    "r8": "mobile.baksacred.com"
+  },
+  "Test": {
+    "q2": "testgp-server.xiatiaotechnology.xyz",
+    "r8": "xw-baksacred.testapp.xiatiaotechnology.xyz"
+  }
+}
