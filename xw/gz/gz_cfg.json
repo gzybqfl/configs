@@ -1,0 +1,10 @@
+{
+  "Prod": {
+    "v4": "tka826.gathrizo.xyz",
+    "t8": "portal.gathrizo.com"
+  },
+  "Test": {
+    "v4": "testgp-server.xiatiaotechnology.xyz",
+    "t8": "xw-gathrizo.testapp.xiatiaotechnology.xyz"
+  }
+}
