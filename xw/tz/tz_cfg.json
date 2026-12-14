@@ -1,0 +1,10 @@
+{
+  "Prod": {
+    "d6": "rp9y49.tokrizu.xyz",
+    "p1": "launch.tokrizu.com"
+  },
+  "Test": {
+    "d6": "testgp-server.virocredit.com",
+    "p1": "xw-tokrizu.testapp.xiatiaotechnology.xyz"
+  }
+}
