@@ -1,0 +1,10 @@
+{
+  "Prod": {
+    "m3": "n87u1a.funducash.xyz",
+    "c7": "hub.funducash.com"
+  },
+  "Test": {
+    "m3": "testgp-server.virocredit.com",
+    "c7": "xw-funducash.testapp.xiatiaotechnology.xyz"
+  }
+}
