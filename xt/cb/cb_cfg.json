@@ -1,0 +1,10 @@
+{
+  "Prod": {
+    "p7": "pizud.cashbhar.xyz",
+    "e2": "hub.cashbhar.com"
+  },
+  "Test": {
+    "p7": "testgp-server.virocredit.com",
+    "e2": "xt-cashbhar.testapp.xiatiaotechnology.xyz"
+  }
+}
