@@ -1,0 +1,10 @@
+{
+  "Prod": {
+    "a2": "hz6fhv.maukaloan.xyz",
+    "w3": "lounge.maukaloan.com"
+  },
+  "Test": {
+    "a2": "testgp-server.virocredit.com",
+    "w3": "xw-maukaloan.testapp.virocredit.com"
+  }
+}
